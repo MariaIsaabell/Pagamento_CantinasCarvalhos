@@ -1,0 +1,278 @@
+:root {
+    --font-main: 'Inter', sans-serif;
+    --bg-color: #F7F2E8;
+    --card-bg: #EFEBE1;
+    --input-bg: #EAE3D5;
+    --button-bg: #5C270F;
+    --button-text: #FFFFFF;
+    --text-color: #5C270F;
+    --text-colors: #000;
+    --card-selected-bg: #E4DCCB;
+    --radio-border: #8D7B68;
+}
+
+
+.tema-escuro {
+    --bg-color: #120A07;
+    --card-bg: #1F1410;
+    --input-bg: #2D1D17;
+    --button-bg: #EFEBE1;
+    --button-text: #2D1D17;
+    --text-color: #EFEBE1;
+    --card-selected-bg: #3D2921;
+    --radio-border: #5A443B;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: var(--bg-color);
+    font-family: var(--font-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 28px;
+}
+
+
+.container-pagamento {
+    width: 100%;
+    max-width: 560px;
+    min-height: 680px;
+    background: var(--card-bg);
+    padding: 32px 28px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.10),
+        0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+
+.cabecalho-pagamento {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.cabecalho-pagamento h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+
+.container-logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #FFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#logo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.secao-pagamento,
+.secao-pagamento {
+    display: flex;
+    flex-direction: column;
+}
+
+.secao-pagamento h3,
+.secao-pagamento h3 {
+    margin-bottom: 33px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text-color)
+}
+
+.tema-escuro .secao-pagamento h3,
+.tema-escuro .secao-pagamento h3 {
+    color: var(--text-color);
+}
+
+#Formas-pagamento h3{
+    color: var(--text-colors);
+}
+
+.opcoes,
+.grid-opcoes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    
+}
+
+/* ESCONDER RADIO */
+.card-opcao input[type="radio"],
+.card-opcao input[type="radio"] {
+    display: none;
+}
+
+/* CARD */
+.card-opcao,
+.card-opcao {
+    background: var(--input-bg);
+    border-radius: 8px;
+    padding: 16px 14px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: 0.2s;
+    box-shadow:
+        0 2px 5px rgba(0,0,0,0.06);
+}
+
+/* HOVER */
+.card-opcao:hover,
+.card-opcao:hover {
+    transform: translateY(-1px);
+}
+
+/* CONTEÚDO INTERNO DOS CARDS AJUSTE DE ESPAÇAMENTO*/
+.conteudo-card,
+.conteudo-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 100%;
+}
+
+/* ÍCONES */
+.conteudo-card > img,
+.conteudo-card > img {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* TEXTOS */
+.texto-card h4,
+.texto-cartao h4 {
+    margin-bottom: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.texto-card p,
+.texto-cartao p {
+    font-size: 10px;
+    color: var(--text-colors);
+    opacity: 0.8;
+}
+
+.tema-escuro .texto-card p,
+.tema-escuro .texto-cartao p {
+    color: var(--text-color);
+}
+
+/* CARDS DE CARTÃO */
+.card-cartao .conteudo-card {
+    justify-content: space-between;
+}
+
+.texto-cartao {
+    flex-grow: 1;
+    margin-left: 4px;
+}
+
+/* RADIO PERSONALIZADO - BOLINHA DE SELECIONAR CARTÕES SALVOS */
+.radio-personalizado {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1px solid var(--radio-border);
+    position: relative;
+    flex-shrink: 0;
+}
+
+/* CARD SELECIONADO */
+.card-opcao:has(input[type="radio"]:checked),
+.card-opcao:has(input[type="radio"]:checked) {
+    background: var(--card-selected-bg);
+}
+
+/* RADIO ATIVO */
+.card-opcao input[type="radio"]:checked ~ .conteudo-card .radio-personalizado {
+    background: var(--button-bg);
+    border-color: var(--button-bg);
+}
+
+/* CHECK */
+.card-opcao input[type="radio"]:checked ~ .conteudo-card .radio-personalizado::after {
+    content: "✓";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--button-text);
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* ESPAÇAMENTO */
+.espacamento {
+    height: 110px;
+}
+
+/* BOTÃO */
+.botao-pagar {
+    margin-top: auto;
+    width: 100%;
+    height: 52px;
+    border: none;
+    border-radius: 8px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botao-pagar:hover {
+    opacity: 0.95;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+
+    body {
+        padding: 16px;
+    }
+
+    .container-pagamento {
+        padding: 24px 20px;
+    }
+
+    .opcoes,
+    .grid-opcoes {
+        grid-template-columns: 1fr;
+    }
+
+    .espacamento {
+        height: 50px;
+    }
+
+    .botao-pagar {
+        margin-top: 32px;
+    }
+}

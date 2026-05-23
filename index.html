@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pagamento</title>
+</head>
+
+<body>
+
+<div class="container-pagamento">
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho-pagamento">
+
+        <div class="container-logo">
+            <img id="logo" src="/img/Logo.png" alt="">
+        </div>
+
+        <h2>Pagamento</h2>
+
+    </header>
+
+    <!-- Formas de pagamento -->
+    <section class="secao-pagamento">
+
+        <div id="Formas-pagamento">
+            <h3>Escolha uma forma de pagamento</h3>
+        </div>
+
+        <div class="opcoes">
+
+            <!-- Adicionar cartão -->
+            <label class="card-opcao">
+
+                <input type="radio" name="metodo-pagamento" value="novo-cartao">
+
+                <div class="conteudo-card">
+
+                    <img src="/img/IconeAdicionarCartão.png" alt="">
+
+                    <div class="texto-card">
+
+                        <h4>Adicionar cartão</h4>
+                        <p>Pague de forma rápida e segura</p>
+
+                    </div>
+
+                </div>
+
+            </label>
+
+            <!-- Pix -->
+            <label class="card-opcao">
+
+                <input type="radio" name="metodo-pagamento" value="pix">
+
+                <div class="conteudo-card">
+
+                    <img src="/img/IconePix.png" alt="">
+
+                    <div class="texto-card">
+
+                        <h4>Pix</h4>
+                        <p>Pague com QR Code ou código</p>
+
+                    </div>
+
+                </div>
+
+            </label>
+
+        </div>
+
+    </section>
+
+    <!-- Espaçamento -->
+    <div class="espacamento"></div>
+
+    <!-- Cartões salvos -->
+    <section class="secao-pagamento">
+
+        <h3>Cartões salvos</h3>
+
+        <div class="grid-opcoes">
+
+            <!-- Mastercard -->
+            <label class="card-opcao card-cartao">
+
+                <input type="radio" name="metodo-pagamento" value="mastercard" checked>
+
+                <div class="conteudo-card">
+
+                    <img src="/img/BandeiraMastercard.svg" alt="">
+
+                    <div class="texto-cartao">
+
+                        <h4>•••• 1234</h4>
+                        <p>Crédito</p>
+
+                    </div>
+
+                    <span class="radio-personalizado"></span>
+
+                </div>
+
+            </label>
+
+            <!-- VR -->
+            <label class="card-opcao card-cartao">
+
+                <input type="radio" name="metodo-pagamento" value="vr">
+
+                <div class="conteudo-card">
+
+                    <img src="/img/BandeiraVR.png" alt="">
+
+                    <div class="texto-cartao">
+
+                        <h4>•••• 9012</h4>
+                        <p>Vale-Alimentação</p>
+
+                    </div>
+
+                    <span class="radio-personalizado"></span>
+
+                </div>
+
+            </label>
+
+        </div>
+
+    </section>
+
+    <!-- Botão -->
+    <button class="botao-pagar">
+        Pagar
+    </button>
+
+</div>
+
+</body>
+</html>
